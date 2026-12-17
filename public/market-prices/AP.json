@@ -3,11 +3,11 @@
   "sourceUrl": "https://consultaprecosdemercado.conab.gov.br/",
   "uf": "AP",
   "searchedPeriods": [
-    "28/09/2026 até 23/10/2026",
-    "31/08/2026 até 25/09/2026",
-    "03/08/2026 até 28/08/2026"
+    "16/11/2026 até 11/12/2026",
+    "19/10/2026 até 13/11/2026",
+    "21/09/2026 até 16/10/2026"
   ],
-  "fetchedAt": "2026-10-29T12:41:24.330Z",
+  "fetchedAt": "2026-12-17T12:36:05.795Z",
   "quotes": [
     {
       "source": "CONAB",
@@ -16,10 +16,10 @@
       "description": "MILHO EM GRÃOS   (60 kg)",
       "uf": "AP",
       "level": "PRODUTOR",
-      "periodStart": "2026-09-28",
-      "periodEnd": "2026-10-02",
-      "sourceDate": "2026-10-02",
-      "rawPeriod": "28/09/26 a 02/10/26",
+      "periodStart": "2026-10-26",
+      "periodEnd": "2026-10-30",
+      "sourceDate": "2026-10-30",
+      "rawPeriod": "26/10/26 a 30/10/26",
       "value": 72
     },
     {
@@ -29,11 +29,11 @@
       "description": "SOJA EM GRÃOS   (60 kg)",
       "uf": "AP",
       "level": "PRODUTOR",
-      "periodStart": "2026-09-14",
-      "periodEnd": "2026-09-18",
-      "sourceDate": "2026-09-18",
-      "rawPeriod": "14/09/26 a 18/09/26",
-      "value": 128
+      "periodStart": "2026-10-12",
+      "periodEnd": "2026-10-16",
+      "sourceDate": "2026-10-16",
+      "rawPeriod": "12/10/26 a 16/10/26",
+      "value": 130
     }
   ],
   "history": [
@@ -309,10 +309,76 @@
       "sourceDate": "2026-10-02",
       "rawPeriod": "28/09/26 a 02/10/26",
       "value": 72
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AP",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-05",
+      "periodEnd": "2026-10-09",
+      "sourceDate": "2026-10-09",
+      "rawPeriod": "05/10/26 a 09/10/26",
+      "value": 72
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AP",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-12",
+      "periodEnd": "2026-10-16",
+      "sourceDate": "2026-10-16",
+      "rawPeriod": "12/10/26 a 16/10/26",
+      "value": 75
+    },
+    {
+      "source": "CONAB",
+      "product": "soy",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "SOJA EM GRÃOS   (60 kg)",
+      "uf": "AP",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-12",
+      "periodEnd": "2026-10-16",
+      "sourceDate": "2026-10-16",
+      "rawPeriod": "12/10/26 a 16/10/26",
+      "value": 130
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AP",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-19",
+      "periodEnd": "2026-10-23",
+      "sourceDate": "2026-10-23",
+      "rawPeriod": "19/10/26 a 23/10/26",
+      "value": 75
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AP",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-26",
+      "periodEnd": "2026-10-30",
+      "sourceDate": "2026-10-30",
+      "rawPeriod": "26/10/26 a 30/10/26",
+      "value": 72
     }
   ],
   "missingProducts": [
     "soy",
+    "corn",
     "cotton",
     "cattle"
   ],

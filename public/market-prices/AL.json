@@ -3,11 +3,11 @@
   "sourceUrl": "https://consultaprecosdemercado.conab.gov.br/",
   "uf": "AL",
   "searchedPeriods": [
-    "07/09/2026 até 02/10/2026",
-    "10/08/2026 até 04/09/2026",
-    "13/07/2026 até 07/08/2026"
+    "16/11/2026 até 11/12/2026",
+    "19/10/2026 até 13/11/2026",
+    "21/09/2026 até 16/10/2026"
   ],
-  "fetchedAt": "2026-10-09T12:51:54.133Z",
+  "fetchedAt": "2026-12-17T12:36:06.081Z",
   "quotes": [
     {
       "source": "CONAB",
@@ -16,10 +16,10 @@
       "description": "MILHO EM GRÃOS   (60 kg)",
       "uf": "AL",
       "level": "PRODUTOR",
-      "periodStart": "2026-07-13",
-      "periodEnd": "2026-07-17",
-      "sourceDate": "2026-07-17",
-      "rawPeriod": "13/07/26 a 17/07/26",
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-11",
+      "sourceDate": "2026-12-11",
+      "rawPeriod": "07/12/26 a 11/12/26",
       "value": 80
     }
   ],
@@ -88,11 +88,127 @@
       "sourceDate": "2026-07-17",
       "rawPeriod": "13/07/26 a 17/07/26",
       "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-12",
+      "periodEnd": "2026-10-16",
+      "sourceDate": "2026-10-16",
+      "rawPeriod": "12/10/26 a 16/10/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-19",
+      "periodEnd": "2026-10-23",
+      "sourceDate": "2026-10-23",
+      "rawPeriod": "19/10/26 a 23/10/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-26",
+      "periodEnd": "2026-10-30",
+      "sourceDate": "2026-10-30",
+      "rawPeriod": "26/10/26 a 30/10/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-11-02",
+      "periodEnd": "2026-11-06",
+      "sourceDate": "2026-11-06",
+      "rawPeriod": "02/11/26 a 06/11/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-11-09",
+      "periodEnd": "2026-11-13",
+      "sourceDate": "2026-11-13",
+      "rawPeriod": "09/11/26 a 13/11/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-11-16",
+      "periodEnd": "2026-11-20",
+      "sourceDate": "2026-11-20",
+      "rawPeriod": "16/11/26 a 20/11/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-11-23",
+      "periodEnd": "2026-11-27",
+      "sourceDate": "2026-11-27",
+      "rawPeriod": "23/11/26 a 27/11/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-11-30",
+      "periodEnd": "2026-12-04",
+      "sourceDate": "2026-12-04",
+      "rawPeriod": "30/11/26 a 04/12/26",
+      "value": 80
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "AL",
+      "level": "PRODUTOR",
+      "periodStart": "2026-12-07",
+      "periodEnd": "2026-12-11",
+      "sourceDate": "2026-12-11",
+      "rawPeriod": "07/12/26 a 11/12/26",
+      "value": 80
     }
   ],
   "missingProducts": [
     "soy",
-    "corn",
     "cotton",
     "cattle"
   ],

@@ -1,6 +1,6 @@
 {
-  "attemptedAt": "2026-11-30T12:39:44.253Z",
-  "completedAt": "2026-11-30T12:39:52.972Z",
+  "attemptedAt": "2026-12-17T12:36:03.647Z",
+  "completedAt": "2026-12-17T12:36:12.653Z",
   "requestedUfs": [
     "AC",
     "AL",
@@ -30,115 +30,27 @@
     "SE",
     "TO"
   ],
-  "updatedUfs": 0,
+  "updatedUfs": 22,
   "failures": [
-    {
-      "uf": "AL",
-      "error": "A Conab não retornou preços válidos recentes para AL."
-    },
-    {
-      "uf": "AP",
-      "error": "A Conab não retornou preços válidos recentes para AP."
-    },
     {
       "uf": "AC",
       "error": "A Conab não retornou preços válidos recentes para AC."
-    },
-    {
-      "uf": "BA",
-      "error": "A Conab não retornou preços válidos recentes para BA."
-    },
-    {
-      "uf": "CE",
-      "error": "A Conab não retornou preços válidos recentes para CE."
     },
     {
       "uf": "AM",
       "error": "A Conab não retornou preços válidos recentes para AM."
     },
     {
-      "uf": "ES",
-      "error": "A Conab não retornou preços válidos recentes para ES."
-    },
-    {
-      "uf": "DF",
-      "error": "A Conab não retornou preços válidos recentes para DF."
-    },
-    {
-      "uf": "GO",
-      "error": "A Conab não retornou preços válidos recentes para GO."
-    },
-    {
-      "uf": "MS",
-      "error": "A Conab não retornou preços válidos recentes para MS."
-    },
-    {
-      "uf": "MA",
-      "error": "A Conab não retornou preços válidos recentes para MA."
-    },
-    {
-      "uf": "MT",
-      "error": "A Conab não retornou preços válidos recentes para MT."
-    },
-    {
       "uf": "PB",
       "error": "A Conab não retornou preços válidos recentes para PB."
-    },
-    {
-      "uf": "MG",
-      "error": "A Conab não retornou preços válidos recentes para MG."
-    },
-    {
-      "uf": "PA",
-      "error": "A Conab não retornou preços válidos recentes para PA."
-    },
-    {
-      "uf": "PI",
-      "error": "A Conab não retornou preços válidos recentes para PI."
-    },
-    {
-      "uf": "PR",
-      "error": "A Conab não retornou preços válidos recentes para PR."
-    },
-    {
-      "uf": "PE",
-      "error": "A Conab não retornou preços válidos recentes para PE."
-    },
-    {
-      "uf": "RS",
-      "error": "A Conab não retornou preços válidos recentes para RS."
     },
     {
       "uf": "RJ",
       "error": "A Conab não retornou preços válidos recentes para RJ."
     },
     {
-      "uf": "RN",
-      "error": "A Conab não retornou preços válidos recentes para RN."
-    },
-    {
-      "uf": "SC",
-      "error": "A Conab não retornou preços válidos recentes para SC."
-    },
-    {
-      "uf": "RO",
-      "error": "A Conab não retornou preços válidos recentes para RO."
-    },
-    {
       "uf": "RR",
       "error": "A Conab não retornou preços válidos recentes para RR."
-    },
-    {
-      "uf": "TO",
-      "error": "A Conab não retornou preços válidos recentes para TO."
-    },
-    {
-      "uf": "SP",
-      "error": "A Conab não retornou preços válidos recentes para SP."
-    },
-    {
-      "uf": "SE",
-      "error": "A Conab não retornou preços válidos recentes para SE."
     }
   ],
   "lookbackWeeks": 12,

@@ -3,11 +3,11 @@
   "sourceUrl": "https://consultaprecosdemercado.conab.gov.br/",
   "uf": "CE",
   "searchedPeriods": [
-    "28/09/2026 até 23/10/2026",
-    "31/08/2026 até 25/09/2026",
-    "03/08/2026 até 28/08/2026"
+    "16/11/2026 até 11/12/2026",
+    "19/10/2026 até 13/11/2026",
+    "21/09/2026 até 16/10/2026"
   ],
-  "fetchedAt": "2026-10-29T12:41:25.445Z",
+  "fetchedAt": "2026-12-17T12:36:06.874Z",
   "quotes": [
     {
       "source": "CONAB",
@@ -16,11 +16,11 @@
       "description": "MILHO EM GRÃOS   (60 kg)",
       "uf": "CE",
       "level": "PRODUTOR",
-      "periodStart": "2026-09-28",
-      "periodEnd": "2026-10-02",
-      "sourceDate": "2026-10-02",
-      "rawPeriod": "28/09/26 a 02/10/26",
-      "value": 75.39
+      "periodStart": "2026-10-05",
+      "periodEnd": "2026-10-09",
+      "sourceDate": "2026-10-09",
+      "rawPeriod": "05/10/26 a 09/10/26",
+      "value": 70.22
     }
   ],
   "history": [
@@ -140,10 +140,24 @@
       "sourceDate": "2026-10-02",
       "rawPeriod": "28/09/26 a 02/10/26",
       "value": 75.39
+    },
+    {
+      "source": "CONAB",
+      "product": "corn",
+      "displayUnit": "R$/sc 60 kg",
+      "description": "MILHO EM GRÃOS   (60 kg)",
+      "uf": "CE",
+      "level": "PRODUTOR",
+      "periodStart": "2026-10-05",
+      "periodEnd": "2026-10-09",
+      "sourceDate": "2026-10-09",
+      "rawPeriod": "05/10/26 a 09/10/26",
+      "value": 70.22
     }
   ],
   "missingProducts": [
     "soy",
+    "corn",
     "cotton",
     "cattle"
   ],
